@@ -1,8 +1,6 @@
 
 
-A violinist pretending to be a hacker. 
-
-I'm interested in how systems work, how they fail, and how to secure them.
+I'm Lu, a violinist with a curiosity for how systems work, how they fail, and how to secure them.
 
 
 ### Technical Skills
