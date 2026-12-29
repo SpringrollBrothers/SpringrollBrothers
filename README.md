@@ -24,12 +24,8 @@ I'm Lu, a violinist with a curiosity for how systems work, how they fail, and ho
 
 ### Home Lab
 
-- Raspberry Pi 5 running Linux
-- Ubuntu and Kali Linux virtual machines
-- Network discovery and traffic analysis
-- SSH configuration and authentication log analysis
-- System hardening and service management
-- Basic Python scripting and automation
+- **SSH log analysis** — Grouped failed logins by source IP and reviewed patterns across usernames and timestamps.
+- **Linux patch management** — Reviewed package changes before upgrading a Raspberry Pi, then verified the running kernel and checked for failed services after reboot.
 
 ### Areas of Interest
 
