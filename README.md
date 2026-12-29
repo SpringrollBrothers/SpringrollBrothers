@@ -1,15 +1,11 @@
 I'm Lu, a violinist with a curiosity for how systems work, how they fail, and how to secure them.
 
-### Selected Projects
-
-- **[SSH Authentication Log Analyzer](https://github.com/SpringrollBrothers/raspberry-pi-security-monitor)** — I wrote a Python script to count SSH password attempts and group failed logins by source IP. The sample shows how I would investigate a cluster of failures.
-- **[DKTestPrep](https://github.com/SpringrollBrothers/DKTestPrep)** — I worked with a team to build a practice app for the Danish citizenship test. I built the question overview, results page, results API endpoint and responsive footer. The README links to my pull requests.
 
 ### Certifications & Training
 
 - GIAC Foundational Cybersecurity Technologies (GFACT)
 - SANS SEC275 — Foundations
-- HackYourFuture Denmark — Full Stack Web Development
+- Full Stack Web Development
 
 ### Technical Skills
 
