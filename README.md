@@ -18,10 +18,6 @@ I'm Lu, a violinist with a curiosity for how systems work, how they fail, and ho
 - **Tools:** Git, Nmap
 - **Cloud:** AWS fundamentals
 
-### Home Lab
-
-- **SSH log analysis** — Grouped failed logins by source IP and reviewed patterns across usernames and timestamps.
-- **Linux patch management** — Reviewed package changes before upgrading a Raspberry Pi, then verified the running kernel and checked for failed services after reboot.
 
 ### Areas of Interest
 
